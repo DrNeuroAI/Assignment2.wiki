@@ -1,4 +1,4 @@
-# Team6_Assignment2_Wiki
+# Home
 2021년 5월 6일부터 시작한 Wiki입니다.
 최초 작성일은 2021년 5월 7일입니다.
 
