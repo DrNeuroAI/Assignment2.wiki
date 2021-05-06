@@ -5,12 +5,13 @@
 ## 팀 구성(역할 분담, Milestone)
 
 #### 팀장
-2016722079 김대현 (swslooser@naver.com) - datecmp, timecmp, README.md, Wiki
+2016722079 김대현 (swslooser@naver.com) - datecmp, timecmp, README.md, Wiki,
                               Milestone - 파일 수정 날짜(월/일) 비교, 파일 수정 시간(시/분) 비교
 #### 팀원
-2016722030 김병민 (byoungmin251@naver.com) - filetime1, filetime2, blockcmp
+2016722030 김병민 (byoungmin251@naver.com) - filetime1, filetime2, blockcmp,
                               Milestone - 파일 시간 받아 오기, 파일 블락 수 비교
-2016722091 최재혁 (cjaeh9770@naver.com) - filestat1, filestat2, sizecmp
+
+2016722091 최재혁 (cjaeh9770@naver.com) - filestat1, filestat2, sizecmp,
                               Milestone - 파일 정보 받아 오기, 파일 사이즈 비교
 ***
 ## Environment
